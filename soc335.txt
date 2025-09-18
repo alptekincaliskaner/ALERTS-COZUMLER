@@ -1,0 +1,53 @@
+1. İlk İnceleme: Alert Üzerinden Başlangıç  
+Alert Detayları:  
+- EventID: 313  
+- Tetiklenme Zamanı: 22 Ocak 2025, 02:37 AM  
+- Dosya: svohost.exe  
+- Dosya Yolu: C:\temp\service_installer\svohost.exe  
+- Hash (SHA-256): b432dcf4a0f0b601b1d79848467137a5e25cab5a0b7b1224be9d3b6540122db9  
+
+Dosya, VirusTotal üzerinde kontrol edildi ve 50/72 güvenlik sağlayıcı tarafından zararlı olarak işaretlendi. Bu durum, dosyanın kötü amaçlı yazılım olduğunu doğruluyor.  
+
+2. Dosya Yolu ve Süreç Bağlantılarının İzlenmesi  
+C:\temp\service_installer\svohost.exe dosyasının bulunduğu yol, kötü amaçlı yazılımlar için genellikle geçici dizinler olarak kullanılıyor. Bu, zararlı yazılımın geçici olarak buraya yerleştirildiğini gösteriyor.  
+
+Yapılması Gerekenler:  
+- Dosyanın bulunduğu dizini ve ilişkili süreçleri izleyin.  
+- powershell.exe üzerinden çalıştırıldığı için şüpheli bir komutla ilişkilidir. Komut satırını ve parametrelerini detaylıca inceleyin (örneğin: -ForceV1).  
+
+3. Süreç İncelemeleri  
+Dosya, C:\Windows\System32\WINDOWSPOWERSHELL\V1.0\powershell.exe tarafından başlatılmış. Bu durum şüpheli çünkü zararlı yazılımlar genellikle PowerShell üzerinden komutları çalıştırır.  
+
+Yapılması Gerekenler:  
+- PowerShell üzerinden başlatılan komutları izleyin ve detayları kaydedin.  
+- -ForceV1 gibi parametrelerin amacını ve potansiyel zararlarını analiz edin.  
+
+4. Sandbox Çalıştırma (Varsa)  
+Dosya, bir sandbox ortamında çalıştırılarak test edildi. Davranış analizi sırasında dosyanın şüpheli aktivitelerde bulunduğu gözlemlendi (dosya değiştirme, ağ bağlantısı kurma gibi).  
+
+Yapılması Gerekenler:  
+- Eğer imkan varsa, dosyayı izole bir ortamda yeniden çalıştırarak daha fazla veri toplayın.  
+- Ağ bağlantıları ve dosya değişikliklerini detaylıca inceleyin.  
+
+5. Ağ Bağlantıları ve İletişim  
+Zararlı yazılımın ağ üzerinden dış bağlantılar kurduğu tespit edildi. Şüpheli IP adresleri ve domainlerle iletişim kurduğu gözlemlendi.  
+
+Yapılması Gerekenler:  
+- Ağda hangi IP'lere ve domainlere bağlandığını tespit edin.  
+- Şüpheli IP’leri güvenlik duvarı veya diğer ağ güvenliği önlemleriyle engelleyin.  
+
+6. Temizlik ve İzleme  
+Zararlı yazılımın etkisini ortadan kaldırmak için, dosyanın ve ilişkili süreçlerin sistemden kaldırılması gerekiyor.  
+
+Yapılması Gerekenler:  
+- Dosyayı ve ilişkili süreçleri manuel olarak silin veya antivirüs kullanarak temizleyin.  
+- Sistem temizlendikten sonra şüpheli aktiviteleri izlemeye devam edin.  
+
+7. Sistem Güncellemeleri ve Yama  
+CVE-2024-49138 güvenlik açığından yararlanıldığı tespit edildi. Bu yüzden sistemi güncel tutmak önemli.  
+
+Yapılması Gerekenler:  
+- İlgili güvenlik güncellemelerini ve yamaları uygulayın.  
+- Sistem ve uygulamaların güncel olduğundan emin olun.  
+
+Raporda başka bir düzenleme gerekirse söylemen yeterli!

@@ -1,0 +1,21 @@
+Olay Özeti  
+EventID: 208  
+Event Time: Dec 12, 2023, 02:15 PM  
+Hostname: WebServer_Test  
+Source IP: 120.48.36.175  
+Destination IP: 104.26.15.61  
+Request URL: http://test-frontend.letsdefend.io/accounts/login  
+Request Method: POST  
+Device Action: Permitted  
+Alert Trigger Reason: Multiple POST requests were soon seen from the same IP to the fixed URI "/accounts/login".  
+
+Olayın Analizi  
+Bu uyarı, aynı IP adresinden, belirli bir URI ("/accounts/login") için ardışık **POST** taleplerinin geldiğini göstermektedir. Bu durum, olası bir **brute force** saldırısı ya da kullanıcı kimlik doğrulama işlemlerinin zorlanması amacıyla yapılan tekrarlanan girişimler olarak yorumlanabilir. Çok sayıda başarısız girişimden sonra, sistem, şüpheli erişim denemelerini engellemiyor ve **Permitted** yanıtı veriyor. Bu tür bir davranış, kullanıcı bilgilerini elde etmek için deneme yanılma yöntemiyle yapılan saldırılara işaret edebilir.
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: Aynı IP adresinden, belirli bir URI'ye yapılan ardışık **POST** istekleri, şüpheli kimlik doğrulama girişimleri.  
+Öneriler:  
+- **brute force** saldırılarına karşı önlem alınmalı ve güvenlik duvarı gibi araçlarla IP sınırlamaları uygulanmalıdır.  
+- Giriş denemeleri için başarısızlık sınırları belirlenmeli ve bu sınır aşıldığında hesap kilitleme mekanizması devreye sokulmalıdır.  
+- **IP filtreleme** uygulanarak belirli IP adreslerinden gelen istekler kısıtlanmalıdır.  
+- Sunucuda **rate limiting** (istek sayısı sınırlama) mekanizmaları etkinleştirilebilir.

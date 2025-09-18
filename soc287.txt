@@ -1,0 +1,26 @@
+Olay Özeti
+EventID: 263
+Event Time: Jun 06, 2024, 03:12 PM
+Hostname: CP-Spark-Gateway-01
+Destination IP Address: 172.16.20.146
+Source IP Address: 203.160.68.12
+HTTP Request Method: POST
+Requested URL: 172.16.20.146/clients/MyCRL
+Request: aCSHELL/../../../../../../../../../../etc/passwd
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:126.0) Gecko/20100101 Firefox/126.0
+Device Action: Allowed
+
+Olayın Analizi
+Bu uyarı, CVE-2024-24919 numaralı güvenlik açığının potansiyel bir istismarını bildirmektedir. Checkpoint Security Gateway üzerinde yapılan bir arbitrary file read (keyfi dosya okuma) saldırısı söz konusudur. Bu tür bir saldırı, saldırganların sistemdeki hassas dosyaları, örneğin /etc/passwd dosyasını, izinsiz şekilde okumasına olanak tanır. Saldırgan, POST isteğiyle sistemdeki kritik dosyaya erişim sağlamaya çalışmıştır. İstek URL'sinde yer alan aCSHELL/../../../../../../../../../../etc/passwd ifadesi, dosya sistemine erişim sağlayan bir yol travesali (directory traversal) saldırısını ifade etmektedir.
+
+Bu saldırı, Mozilla/5.0 kullanıcı ajanı ile gerçekleştirilmiş ve CVE-2024-24919 açığının istismarı için belirtilen modelle uyumlu bir desen tespit edilmiştir. Cihaz, isteği allowed olarak işlemiştir, yani bu istek sisteme girmiş ve potansiyel bir güvenlik tehdidi oluşturmuştur.
+
+Sonuç ve Öneriler
+Şüpheli Aktivite: Saldırgan, Check Point Security Gateway üzerindeki dosya okuma açığını kullanarak hassas dosyalara erişmeye çalışmıştır.
+Öneriler:
+
+CVE-2024-24919 açığına karşı hızlıca yamanın yapılması gerekmektedir.
+Web uygulaması güvenliği için input validation ve output encoding yöntemlerinin kullanılması önerilir.
+Web Application Firewall (WAF) ve Intrusion Detection Systems (IDS) kullanarak bu tür saldırılar tespit edilebilir ve engellenebilir.
+Güvenli yapılandırmalar için directory traversal denemelerinin önlenmesi sağlanmalıdır.
+Erişim loglarının sürekli izlenmesi ve anormal etkinliklerin tespiti için proaktif izleme sistemlerinin kurulması önemlidir.

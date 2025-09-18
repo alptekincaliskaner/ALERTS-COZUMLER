@@ -1,0 +1,27 @@
+Olay Özeti
+EventID: 314
+Event Time: Feb 04, 2025, 04:18 PM
+SMTP Address: 84.38.130.118
+Source Address: projectmanagement@pm.me
+Destination Address: Austin@letsdefend.io
+E-mail Subject: Important: Action Required for Upcoming Project Deadline
+Attachment: mail.rtf
+Attachment Hash: df993d037cdb77a435d6993a37e7750dbbb16b2df64916499845b56aa9194184
+Device Action: Allowed
+
+Olayın Analizi
+Bu uyarı, CVE-2025-21298 güvenlik açığından faydalanan bir zero-click uzaktan kod çalıştırma (RCE) saldırısını bildiriyor. Olayda, e-posta projectmanagement@pm.me adresinden Austin@letsdefend.io adresine gönderilmiştir ve konu başlığı "Important: Action Required for Upcoming Project Deadline" olarak belirlenmiştir. E-posta, mail.rtf adlı bir RTF (Rich Text Format) eki içeriyor ve bu ek, bilinen bir CVE exploit paterniyle ilişkili olarak zararlı olarak tanımlanmıştır.
+
+RTF dosyası, kullanıcı etkileşimi gerektirmeden (zero-click), bilgisayara zararlı yazılım yükleyebilen ve bilgisayarın güvenliğini tehlikeye atabilen bir tür dosya formatıdır. Bu dosya, sistemde kötü amaçlı kodu çalıştırabilen bir açığı hedef almaktadır.
+
+E-posta ve eki allowed olarak işlenmiş olsa da, bu tür bir güvenlik açığı ciddi zararlara yol açabilir.
+
+Sonuç ve Öneriler
+Şüpheli Aktivite: Zero-click RCE saldırısı şüpheli ve potansiyel olarak zararlıdır.
+Öneriler:
+
+Kullanıcılar, bilmedikleri kaynaklardan gelen e-postalarla dikkatli olmalı ve özellikle şüpheli ekleri açmamalıdır.
+RTF eklerinin engellenmesi veya sandbox ortamlarında taranması önerilir.
+Anti-malware yazılımları güncel tutulmalı ve dosya ekleri üzerinde derinlemesine tarama yapılmalıdır.
+Patch management süreci hızlandırılmalı ve bu tür güvenlik açıklarını kapatan yamanın (patch) hemen uygulanması sağlanmalıdır.
+E-posta sunucularında attachment filtering yapılmalı, yalnızca güvenli dosya türlerine izin verilmelidir.

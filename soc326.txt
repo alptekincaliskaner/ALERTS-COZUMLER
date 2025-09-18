@@ -1,0 +1,22 @@
+Olay Özeti
+EventID: 304
+Event Time: Sep 17, 2024, 12:05 PM
+Source Address: no-reply@cti-report.io
+Destination Address: soc@letsdefend.io
+Subject: Impersonating Domain MX Record Change Detected
+Device Action: Allowed
+
+Olayın Analizi
+Bu uyarı, bir alan adı MX (Mail Exchange) kaydında yapılan değişikliği bildirmektedir. Değişiklik, letsdefwnd[.]io domaini üzerinde gerçekleştirilmiş ve bu, potansiyel phishing (kimlik avı) etkinliklerinin göstergesi olabilir. MX record değişikliği, saldırganların meşru bir alan adını taklit ederek e-posta trafiğini kendi sistemlerine yönlendirmeye çalıştığını gösteriyor. Bu durumda, mail.mailerhost[.]net adresi, e-posta trafiğini yönlendirmek için kullanılan yeni MX record olarak belirlenmiştir.
+
+Değişiklik, şüpheli bir alan adıyla yapılmış olup, bu tür bir etkinlik, hedef kişilerin veya kurumların kişisel bilgilerini çalmaya yönelik bir girişimi işaret edebilir. Ancak, cihaz bu isteği allowed olarak işlemeye devam etmiştir.
+
+Sonuç ve Öneriler
+Şüpheli Aktivite: MX kaydında yapılan değişiklik, phishing saldırısının bir parçası olabilir.
+Öneriler:
+
+Domain adlarının MX kayıtları ve diğer DNS bilgileri düzenli olarak denetlenmelidir.
+DNS monitoring ve DNSSEC (DNS Security Extensions) kullanılarak, DNS tabanı üzerinden yapılan değişiklikler daha güvenli hale getirilebilir.
+Alan adı sahiplerinin, alan adı yönetim araçlarına güçlü şifreleme ve kimlik doğrulama yöntemleri eklemeleri önerilir.
+Email filtering ve anti-phishing yazılımlarının kullanılması, bu tür taklit e-posta trafiğini engellemede faydalı olacaktır.
+Kullanıcılar, bilinmeyen e-posta adreslerinden gelen mesajları ve ekli linkleri dikkatle incelemeli ve şüpheli görünen herhangi bir e-posta ile etkileşimde bulunmamalıdır.

@@ -1,0 +1,21 @@
+Olay Özeti  
+EventID: 214  
+Event Time: Jan 01, 2024, 12:37 PM  
+SMTP Address: 158.69.201.47  
+Source Address: security@microsecmfa.com  
+Destination Address: Claire@letsdefend.io  
+E-mail Subject: New Year's Mandatory Security Update: Implementing Multi-Factor Authentication (MFA)  
+Device Action: Allowed  
+Alert Trigger Reason: Detection of **QR Code Phishing** (Quishing) in the email content.
+
+Olayın Analizi  
+Bu uyarı, bir e-posta mesajının, **QR Code Phishing** yani **Quishing** tekniğini içeren bir saldırı içerdiğini bildirmektedir. E-posta, kullanıcıları **Multi-Factor Authentication (MFA)**'yı etkinleştirmeye zorlamak amacıyla gönderilmiş gibi görünüyor. **Security@microsecmfa.com** adresinden gönderilen bu e-posta, içerdiği **QR kodu** ile, hedef kişiyi kötü amaçlı bir kaynağa yönlendirmeyi amaçlamaktadır. Bu tür saldırılar, hedefin kişisel bilgilerini çalmayı ve kimlik avı amacı güdüyor olabilir. 
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: E-posta içeriğinde QR kodu kullanılarak kimlik avı saldırısının gerçekleştirilmesi amaçlanmıştır.  
+Öneriler:  
+- E-posta içeriği ve QR kodu detaylı şekilde incelenmeli, şüpheli bağlantılar kontrol edilmelidir.  
+- **MFA**'nın etkinleştirilmesi, ancak sadece güvenilir yöntemler kullanılarak yapılmalıdır.  
+- **Anti-phishing** filtreleri ve güvenlik yazılımları, e-posta trafiğini tarayarak şüpheli içeriklere karşı önceden uyarı verebilir.  
+- E-posta gönderen adresin doğruluğu kontrol edilmelidir, zira sahte e-posta adresleri bu tür saldırılar için yaygın kullanılır.  
+- Çalışanlar ve kullanıcılar arasında **phishing** farkındalığı eğitimi yapılmalıdır.

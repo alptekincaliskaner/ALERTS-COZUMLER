@@ -1,0 +1,22 @@
+Olay Özeti  
+EventID: 161  
+Event Time: Jun 21, 2023, 11:02 AM  
+Hostname: Henry  
+IP Address: 172.16.17.149  
+Process Name: Utilman.exe  
+Parent Process: Winlogon.exe  
+Command Line: `net user superman onepunch123 /add`  
+Device Action: Allowed  
+
+Olayın Analizi  
+Utilman.exe'in Winlogon.exe üzerinden tetiklenmesi, şüpheli bir davranışa işaret eder. Bu, net user komutuyla yeni bir kullanıcı (superman) eklenmesi girişimi, kötü niyetli bir erişim sağlama çabası olabilir.  
+Process Hash (ded8fd7f36417f66eb6ada10e0c0d7c0022986e9) VirusTotal’da 0 sonuç döndürdü, yani hash bilinen kötü amaçlı yazılımlarla eşleşmedi. Ancak bu, dosyanın hala kötüye kullanılmış olabileceğini gösterir.  
+Cihaz eylemi "Allowed" olarak kaydedildi, bu da güvenlik yazılımının bu eylemi engellemediğini gösterir, potansiyel bir güvenlik açığı olabilir.  
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: Winlogon.exe üzerinden gelen net user komutu, yetkisiz bir erişim girişimi olabilir.  
+Öneriler:  
+Winlogon.exe ve Utilman.exe'i kontrol edin.  
+Yeni eklenen superman kullanıcı hesabını inceleyin.  
+Güvenlik yapılandırmalarını gözden geçirin, bu tür komutların engellenmesi sağlanmalıdır.
+

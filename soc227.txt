@@ -1,0 +1,23 @@
+Olay Özeti  
+EventID: 189  
+Event Time: Oct 06, 2023, 08:05 PM  
+Hostname: MS-SharePointServer  
+Destination IP Address: 172.16.17.233  
+Source IP Address: 39.91.166.222  
+HTTP Request Method: GET  
+Requested URL: /_api/web/siteusers  
+User-Agent: python-requests/2.28.1  
+Alert Trigger Reason: This activity may be indicative of an attempt to exploit the CVE-2023-29357 vulnerability, which could potentially lead to unauthorized access and privilege escalation within the SharePoint server.  
+Device Action: Allowed  
+File (Password: infected): Download  
+
+Olayın Analizi  
+CVE-2023-29357 güvenlik açığı, Microsoft SharePoint Server için kritik bir zafiyet olup, kötü niyetli bir kullanıcının yetkisiz erişim sağlaması ve ayrıcalık yükseltmesi için kullanılabilir. Bu uyarı, bir **GET** isteği ile SharePoint API'sine yapılan erişimle ilgili olup, **python-requests** kütüphanesi kullanılarak yapılmış. İlgili URL'den, site kullanıcı bilgilerine ulaşılmaya çalışılmış. Bu tür bir etkinlik, CVE-2023-29357 açığının sömürüldüğüne dair şüpheli bir davranışı işaret edebilir. Ayrıca, cihazın "Allowed" yanıtı vermesi, bu tür bir erişim için herhangi bir engelleme yapılmadığını gösteriyor.  
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: SharePoint Server üzerinden CVE-2023-29357 güvenlik açığının sömürülmesi girişimi.  
+Öneriler:  
+- CVE-2023-29357 güvenlik açığına karşı güncelleme ve yamanın hemen uygulanması sağlanmalıdır.  
+- SharePoint Server üzerinde API erişim kontrolleri gözden geçirilmeli ve izinsiz erişim girişimleri engellenmelidir.  
+- Kötü niyetli Python botları gibi otomatik araçlardan gelen istekler için IP adresi bazında filtreleme yapılabilir.  
+- Sistem logları detaylı şekilde incelenmeli ve şüpheli aktiviteler raporlanmalıdır.  

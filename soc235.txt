@@ -1,0 +1,22 @@
+Olay Özeti  
+EventID: 197  
+Event Time: Nov 09, 2023, 09:47 AM  
+Hostname: Confluence Data Center  
+Destination IP Address: 172.16.17.234  
+Source IP Address: 43.130.1.222  
+HTTP Request Method: GET  
+Requested URL: /server-info.action?bootstrapStatusProvider.applicationConfig.setupComplete=false  
+User-Agent: curl/7.88.1  
+Alert Trigger Reason: This activity may be indicative of an attempt to exploit the CVE-2023-22515 vulnerability, which could potentially lead to create a new administrator user.  
+Device Action: Allowed  
+
+Olayın Analizi  
+**CVE-2023-22515** güvenlik açığı, Atlassian Confluence Data Center ve Server sürümlerini etkileyen bir zafiyettir. Bu açık, kötü niyetli saldırganların Confluence instance’larına izinsiz erişim sağlayarak yeni bir yönetici kullanıcı oluşturmasına imkan verir. Burada görülen **GET** isteği, **curl** aracıyla yapılmış olup, `server-info.action` URL’sine erişilerek **bootstrapStatusProvider.applicationConfig.setupComplete=false** parametresi gönderilmiş. Bu parametre, yapılandırma süreci tamamlanmamış bir uygulama üzerinde açık erişim sağlamaya yönelik bir saldırı olabilir. Cihazın "Allowed" yanıtı vermesi, bu tür bir erişimin engellenmediğini gösteriyor.  
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: Confluence sunucusunda **CVE-2023-22515** güvenlik açığının sömürülmesi girişimi.  
+Öneriler:  
+- **CVE-2023-22515** güvenlik açığına karşı bir yama uygulanmalıdır.  
+- Confluence sunucusundaki erişim kontrolleri gözden geçirilmelidir, özellikle yapılandırma bilgilerine ve yönetici erişimlerine yönelik koruma sağlanmalıdır.  
+- **curl** gibi araçlardan gelen istekler için filtreleme yapılabilir.  
+- Şüpheli IP adreslerine karşı ek güvenlik önlemleri alınmalıdır.  

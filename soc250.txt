@@ -1,0 +1,24 @@
+Olay Özeti  
+EventID: 212  
+Event Time: Dec 27, 2023, 11:22 AM  
+Hostname: Arthur  
+Ip Address: 172.16.17.72  
+Process Name: EmailDownloader.exe  
+Process Path: C:\Users\LetsDefend\Downloads\EmailDownloader.exe  
+Parent Process: C:\Windows\Explorer.EXE  
+Command Line: C:\Users\LetsDefend\Downloads\EmailDownloader.exe  
+File Hash: cd2ba296828660ecd07a36e8931b851dda0802069ed926b3161745aae9aa6daa  
+Device Action: Allowed  
+Alert Trigger Reason: Unusual or suspicious patterns of behavior linked to the hash have been identified, indicating potential malicious intent.  
+
+Olayın Analizi  
+Bu uyarı, **EmailDownloader.exe** adlı bir dosyanın şüpheli bir şekilde çalıştığını ve belirli bir hash'e bağlı olarak potansiyel kötü niyetli bir etkinlik gösterdiğini belirtmektedir. Dosya, **Explorer.EXE** adlı ana süreçten başlatılmış ve **EmailDownloader.exe**'nin bulunduğu dizin, kullanıcıların indirme klasörüne yönlendirilmiştir. Bu durum, verilerin yetkisiz bir şekilde indirilmeye çalışıldığını veya e-posta bilgilerini çalmaya yönelik bir araç kullanıldığını gösterebilir. Dosyanın hash'iyle ilişkili, daha önce tanımlanmış kötü amaçlı davranışlar tespit edilmiştir. Ancak, **Allowed** yanıtı verilmiş ve dosya çalışmaya devam etmiştir.
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: **APT35 HyperScrape** veri sızdırma aracının tespiti, e-posta indiricisi gibi bir aracın şüpheli kullanımı.  
+Öneriler:  
+- **EmailDownloader.exe** dosyasının kaynağı ve doğruluğu doğrulanmalıdır.  
+- Bu dosyanın çalıştırılmasına engel olacak güvenlik önlemleri alınmalıdır.  
+- Sistemde veri sızdırma ile ilgili izleme ve analizler sıklaştırılmalıdır.  
+- Dosyanın hash'ini **VirusTotal** veya diğer güvenlik araçlarıyla kontrol ederek, dosyanın daha önce zararlı olup olmadığına bakılmalıdır.  
+- İlgili cihazlarda daha geniş kapsamlı bir güvenlik taraması yapılmalıdır.

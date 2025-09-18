@@ -1,0 +1,21 @@
+Olay Özeti  
+EventID: 234  
+Event Time: Mar 07, 2024, 11:44 AM  
+Source IP Address: 218.92.0.56  
+Destination IP Address: 172.16.17.148  
+Destination Hostname: Matthew  
+Protocol: RDP  
+Firewall Action: Allowed  
+Alert Trigger Reason: Login failure from a single source with different non-existing accounts.
+
+Olayın Analizi  
+Bu uyarı, **RDP (Remote Desktop Protocol)** üzerinden yapılan bir **brute force** saldırısını işaret etmektedir. Kaynak IP adresi **218.92.0.56**'dan yapılan giriş denemelerinde, farklı, var olmayan kullanıcı hesapları için başarısız oturum açma girişimleri tespit edilmiştir. RDP üzerinden yapılan brute force saldırıları, şifre tahmin etme yoluyla sisteme yetkisiz erişim sağlama amacı güder. Ancak, bu denemeler **Firewall** tarafından engellenmemiş ve işlem **Allowed** olarak kaydedilmiştir.
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: **RDP brute force** saldırısı denemesi yapılmıştır, ancak güvenlik önlemleri yeterince tetiklenmemiştir.  
+Öneriler:  
+- **RDP erişimini** sadece belirli IP adreslerine sınırlamak, özellikle güvenilmeyen kaynaklardan gelen bağlantıları engellemek faydalı olacaktır.  
+- RDP üzerinden yapılan giriş denemeleri için **çok faktörlü kimlik doğrulama (MFA)** etkinleştirilmelidir.  
+- RDP için güçlü şifre politikaları uygulanmalı, standart şifreler ve yaygın hesap isimlerinden kaçınılmalıdır.  
+- **Firewall** veya başka güvenlik çözümleri ile **brute force saldırıları** tespit edilebilir ve engellenebilir, bu yüzden daha sıkı güvenlik önlemleri alınmalıdır.  
+- Sürekli **log incelemeleri** yapılmalı ve şüpheli IP adreslerine karşı eylemler alınmalıdır.

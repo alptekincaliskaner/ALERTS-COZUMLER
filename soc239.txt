@@ -1,0 +1,24 @@
+Olay Özeti  
+EventID: 201  
+Event Time: Nov 21, 2023, 12:24 PM  
+Hostname: Splunk Enterprise  
+Source IP Address: 180.101.88.240  
+Destination IP Address: 172.16.20.13  
+HTTP Request Method: POST  
+Requested URL: http://18.219.80.54:8000/en-US/splunkd/__upload/indexing/preview?output_mode=json&props.NO_BINARY_CHECK=1&input.path=shell.xsl  
+Trigger File Path: /opt/splunk/var/run/splunk/dispatch/1700556926.3/shell.xsl  
+Alert Trigger Reason: Detected a malicious XSLT upload in Splunk Enterprise with the potential to trigger remote code execution.  
+Device Action: Allowed  
+File (Password: infected): Download  
+
+Olayın Analizi  
+Splunk Enterprise üzerinde yapılan **POST** isteği, **shell.xsl** adlı dosyanın yüklenmeye çalışıldığını göstermektedir. Bu dosya, XSLT (Extensible Stylesheet Language Transformations) dosyası olarak gönderilmiş ve kötü niyetli bir içerik taşıyor olabilir. XSLT dosyaları, genellikle uzaktan kod çalıştırmak için kullanılabilecek saldırılar için kullanılır. İlgili URL, Splunk Enterprise'ün indeksleme işlevine yönelik bir yükleme denemesi yapmıştır. **XSLT yüklemesi**, uzaktan kod çalıştırma (RCE) saldırısına yol açabilecek bir güvenlik açığına işaret edebilir. Cihazın "Allowed" yanıtı vermesi, bu tür bir saldırının engellenmediğini ve dosyanın yüklenmesine izin verildiğini göstermektedir.  
+
+Sonuç ve Öneriler  
+Şüpheli Aktivite: Splunk Enterprise sistemine **malicious XSLT** yüklemesi ve olası **uzaktan kod çalıştırma** saldırısı girişimi.  
+Öneriler:  
+- Splunk Enterprise ve ilgili bileşenler için güvenlik yamaları uygulanmalıdır.  
+- XSLT yüklemeleri engellenmeli ve yalnızca güvenilir dosya türlerine izin verilmelidir.  
+- **/opt/splunk/var/run/splunk/dispatch/** klasöründeki şüpheli dosyalar gözden geçirilmeli ve incelenmelidir.  
+- XSLT yüklemelerinin sisteme zarar vermemesi için ek güvenlik katmanları (örneğin, dosya türü filtreleme) uygulanmalıdır.  
+- Şüpheli IP adreslerine karşı erişim kısıtlamaları getirilmelidir.

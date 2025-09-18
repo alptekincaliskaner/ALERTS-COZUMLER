@@ -1,0 +1,23 @@
+Olay Özeti
+EventID: 257
+Event Time: May 13, 2024, 09:22 AM
+SMTP Address: 103.80.134.63
+Source Address: free@coffeeshooop.com
+Destination Address: Felix@letsdefend.io
+E-mail Subject: Free Coffee Voucher
+Device Action: Allowed
+
+Olayın Analizi
+Bu uyarı, bir phishing saldırısının göstergesi olarak, şüpheli bir e-posta bildiriyor. Gönderici adresi free@coffeeshooop.com, genel olarak şüpheli görünüyor çünkü baş harflerindeki yanlış yazımlar (örneğin "coffeeshooop" yerine "coffeeshop") tipik bir phishing e-posta özelliğidir. E-posta konusu "Free Coffee Voucher" başlığıyla, alıcıyı bir teklif için tıklamaya teşvik etmek amacıyla kullanılıyor. Phishing saldırılarında, alıcıları zararlı bir bağlantıya yönlendirmek ya da kişisel bilgilerini çalmak için bu tür yanıltıcı e-postalar sıklıkla kullanılmaktadır.
+
+Bu olayda, e-posta Felix@letsdefend.io adresine ulaşmış ve cihaz, mesajı allowed olarak işlemeye devam etmiştir. Ancak bu tür e-postalar genellikle kullanıcıyı kandırarak zararlı yazılımların yüklenmesini veya kişisel bilgilerin çalınmasını sağlayabilir.
+
+Sonuç ve Öneriler
+Şüpheli Aktivite: E-posta, phishing saldırısının göstergelerini taşıyor.
+Öneriler:
+
+Kullanıcılar, tanımadıkları göndericilerden gelen e-postalarda dikkatli olmalı ve şüpheli bağlantılara tıklamamalıdır.
+E-posta adresleri dikkatle incelenmeli, yanlış yazılmış domainler veya garip görünümler için uyarı verilmelidir.
+Anti-phishing yazılımları ve spam filter uygulamaları, phishing saldırılarını engellemek için etkinleştirilmelidir.
+URL filtering ve email filtering sistemleri, şüpheli e-postaları otomatik olarak engellemek için kullanılmalıdır.
+Kullanıcı eğitimi ve farkındalık artırma programları düzenlenmelidir.
